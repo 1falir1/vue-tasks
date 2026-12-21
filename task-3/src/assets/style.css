@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1;
+}
+
+.theme-light {
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.theme-dark {
+  background-color: #181a1b;
+  color: #f8f9fa;
+}
+
+.theme-dark .card {
+  background-color: #242729;
+  color: #f8f9fa;
+  border-color: #3a3f44;
+}
+
+.theme-dark .app-footer {
+  background-color: #242729 !important;
+  color: #f8f9fa;
+  border-color: #3a3f44 !important;
+}
+
+.cart-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+}
+
+.cart-modal {
+  width: 100%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  border-radius: 8px;
+}
+
+.nav-link.router-link-active {
+  text-decoration: underline;
+  font-weight: 600;
+}

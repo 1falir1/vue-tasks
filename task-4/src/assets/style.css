@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.product-image {
+  height: 180px;
+  object-fit: cover;
+}
+
+.nav-link.router-link-active {
+  text-decoration: underline;
+  font-weight: 600;
+}
