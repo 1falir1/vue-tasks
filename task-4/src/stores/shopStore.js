@@ -8,42 +8,42 @@ export const useShopStore = defineStore('shop', {
         name: 'Наушники',
         description: 'Беспроводные наушники с чистым звуком',
         price: 2500,
-        image: 'https://picsum.photos/seed/headphones/400/250'
+        image: '/images/headphones.svg'
       },
       {
         id: 2,
         name: 'Клавиатура',
         description: 'Компактная механическая клавиатура',
         price: 4200,
-        image: 'https://picsum.photos/seed/keyboard/400/250'
+        image: '/images/keyboard.svg'
       },
       {
         id: 3,
         name: 'Мышь',
         description: 'Удобная оптическая мышь для работы и игр',
         price: 1500,
-        image: 'https://picsum.photos/seed/mouse/400/250'
+        image: '/images/mouse.svg'
       },
       {
         id: 4,
         name: 'Рюкзак',
         description: 'Городской рюкзак с отделением для ноутбука',
         price: 3100,
-        image: 'https://picsum.photos/seed/backpack/400/250'
+        image: '/images/backpack.svg'
       },
       {
         id: 5,
         name: 'Термокружка',
         description: 'Сохраняет напиток горячим до 6 часов',
         price: 950,
-        image: 'https://picsum.photos/seed/mug/400/250'
+        image: '/images/mug.svg'
       },
       {
         id: 6,
         name: 'Настольная лампа',
         description: 'Светодиодная лампа с регулировкой яркости',
         price: 1800,
-        image: 'https://picsum.photos/seed/lamp/400/250'
+        image: '/images/lamp.svg'
       }
     ],
     cart: [],

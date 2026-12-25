@@ -4,7 +4,7 @@ const productsList = Array.from({ length: 30 }, (_, index) => ({
   id: index + 1,
   title: `Товар №${index + 1}`,
   price: (index + 1) * 100,
-  image: `https://picsum.photos/seed/product-${index + 1}/300/200`
+  image: `/images/product-${index + 1}.svg`
 }))
 
 export const useMainStore = defineStore('main', {
